@@ -1,0 +1,8 @@
+
+Name: Odishika Darell
+Matric Number: 22cg031899
+Department: Computer Science
+Machine Learning Algorithm Used: Linear Regression
+Model Persistence Method: Pickle
+Live URL: https://house-price-prediction-project-3aym.onrender.com
+GitHub Repository Link: https://github.com/cybernetix1/House-Price-Prediction-Project
